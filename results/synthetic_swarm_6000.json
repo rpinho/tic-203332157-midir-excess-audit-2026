@@ -1,0 +1,38 @@
+{
+  "n_per_class": 1500,
+  "total_synthetic_targets": 6000,
+  "seed": 20261214,
+  "confusion_matrix": {
+    "normal_old_k6v": {
+      "NO_SIGNIFICANT_EXCESS_OR_ARTIFACT": 1500,
+      "BACKGROUND_GALAXY_OR_BLEND": 0,
+      "YOUNG_STAR_DEBRIS_DISK": 0,
+      "ANOMALOUS_OLD_WARM_EXCESS": 0
+    },
+    "bg_dusty_galaxy": {
+      "NO_SIGNIFICANT_EXCESS_OR_ARTIFACT": 0,
+      "BACKGROUND_GALAXY_OR_BLEND": 1489,
+      "YOUNG_STAR_DEBRIS_DISK": 0,
+      "ANOMALOUS_OLD_WARM_EXCESS": 11
+    },
+    "young_dusty_k6v": {
+      "NO_SIGNIFICANT_EXCESS_OR_ARTIFACT": 0,
+      "BACKGROUND_GALAXY_OR_BLEND": 0,
+      "YOUNG_STAR_DEBRIS_DISK": 1500,
+      "ANOMALOUS_OLD_WARM_EXCESS": 0
+    },
+    "anomalous_old_excess": {
+      "NO_SIGNIFICANT_EXCESS_OR_ARTIFACT": 0,
+      "BACKGROUND_GALAXY_OR_BLEND": 0,
+      "YOUNG_STAR_DEBRIS_DISK": 38,
+      "ANOMALOUS_OLD_WARM_EXCESS": 1462
+    }
+  },
+  "metrics": {
+    "tpr_anomalous_old_excess": 0.9746666666666667,
+    "fpr_bg_galaxy_as_anomalous": 0.007333333333333333,
+    "fpr_young_star_as_anomalous": 0.0,
+    "fpr_normal_k6v_as_anomalous": 0.0
+  },
+  "gates_passed": true
+}

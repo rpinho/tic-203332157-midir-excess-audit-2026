@@ -1,0 +1,2 @@
+designation,ra,dec,sigra,sigdec,w1mpro,w1sigmpro,w1snr,w1rchi2,w2mpro,w2sigmpro,w2snr,w2rchi2,w3mpro,w3sigmpro,w3snr,w3rchi2,w4mpro,w4sigmpro,w4snr,w4rchi2,cc_flags,ext_flg,nb,na,ph_qual,pmra,pmdec,sigpmra,sigpmdec,w1mjdmean,w3mjdmean,w4mjdmean
+J131338.96-193804.5,198.4123472,-19.6346008,0.0338,0.0331,9.785,0.022,48.8,2.545e+00,9.767,0.021,52.9,2.216e+00,8.291,0.021,50.7,1.004e+00,6.360,0.050,21.7,1.137e+00,0000,0,1,0,AAAA,77,-79,28,28,55386.77392813,55308.68560486,55308.68560486

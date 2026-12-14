@@ -1,0 +1,233 @@
+{
+  "target_name": "WISEA J131338.96-193804.5",
+  "tic_id": "203332157",
+  "query_ra_deg": 198.41233333333332,
+  "query_dec_deg": -19.63458333333333,
+  "generated_utc": "2026-12-14T12:32:13.218111+00:00",
+  "files": [
+    {
+      "file": "data/raw/gaia_dr3_60arcsec.csv",
+      "bytes": 1486,
+      "sha256": "d9ad2c85b76c3aa4ac16a3b311a817908b495cf807ab1954d419bd17eb53e78b",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "query": "\n    SELECT source_id, ra, dec, ra_error, dec_error, parallax, parallax_error,\n           pmra, pmra_error, pmdec, pmdec_error, ruwe,\n           astrometric_excess_noise, astrometric_excess_noise_sig,\n           ipd_frac_multi_peak, non_single_star,\n           phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp,\n           phot_bp_rp_excess_factor, radial_velocity, radial_velocity_error,\n           rv_nb_transits, rv_chisq_pvalue, rv_amplitude_robust, vbroad,\n           teff_gspphot, logg_gspphot, mh_gspphot,\n           ag_gspphot, ebpminrp_gspphot, distance_gspphot\n    FROM gaia_dr3_source\n    WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 198.412333, -19.634583, 0.016667)) = 1\n",
+      "fetched_utc": "2026-12-14T12:31:53.468931+00:00"
+    },
+    {
+      "file": "data/raw/allwise_30arcsec.csv",
+      "bytes": 485,
+      "sha256": "819d52016d0ad89f90344f56055da22ab3c8596498119c59ce739905e70705db",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "query": "\n    SELECT designation, ra, dec, sigra, sigdec,\n           w1mpro, w1sigmpro, w1snr, w1rchi2,\n           w2mpro, w2sigmpro, w2snr, w2rchi2,\n           w3mpro, w3sigmpro, w3snr, w3rchi2,\n           w4mpro, w4sigmpro, w4snr, w4rchi2,\n           cc_flags, ext_flg, nb, na, ph_qual,\n           pmra, pmdec, sigpmra, sigpmdec,\n           w1mjdmean, w3mjdmean, w4mjdmean\n    FROM allwise_p3as_psd\n    WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 198.412333, -19.634583, 0.008333)) = 1\n    ",
+      "fetched_utc": "2026-12-14T11:55:31.713791+00:00"
+    },
+    {
+      "file": "data/raw/twomass_30arcsec.csv",
+      "bytes": 176,
+      "sha256": "65902c5faee11372b2780c936936d6bcada62df777301ef54508bad5c2e2ec51",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "query": "\n    SELECT designation, ra, dec, j_m, j_cmsig, h_m, h_cmsig, k_m, k_cmsig, ph_qual, rd_flg, bl_flg, cc_flg\n    FROM fp_psc\n    WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 198.412333, -19.634583, 0.008333)) = 1\n    ",
+      "fetched_utc": "2026-12-14T11:55:54.556546+00:00"
+    },
+    {
+      "file": "data/raw/catwise2020_30arcsec.csv",
+      "bytes": 758,
+      "sha256": "646459dd0cd0db0fd0beb268f1db6223aeeb65b41fc8f20c9c5d68ff738ea60a",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "query": "\n    SELECT source_name, ra, dec, w1mpro, w1sigmpro, w2mpro, w2sigmpro,\n           pmra, sigpmra, pmdec, sigpmdec, ra_pm, dec_pm, ab_flags, cc_flags\n    FROM catwise_2020\n    WHERE CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 198.412333, -19.634583, 0.008333)) = 1\n    ",
+      "fetched_utc": "2026-12-14T11:56:00.405924+00:00"
+    },
+    {
+      "file": "data/raw/neowiser_10yr.tbl",
+      "bytes": 61944,
+      "sha256": "4a345f676351beb62398c329e5dce8a09d0d97f6457da23608651e0acdbb175d",
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query",
+      "query": "{\"catalog\": \"neowiser_p1bs_psd\", \"spatial\": \"cone\", \"objstr\": \"198.412333 -19.634583\", \"radius\": \"5\", \"radunits\": \"arcsec\", \"outfmt\": \"1\", \"selcols\": \"mjd,ra,dec,sigra,sigdec,w1mpro,w1sigmpro,w2mpro,w2sigmpro,qual_frame,qi_fact,saa_sep,moon_masked,cc_flags,ph_qual\"}",
+      "fetched_utc": "2026-12-14T11:56:05.044357+00:00"
+    },
+    {
+      "file": "data/raw/neowiser_10yr.csv",
+      "bytes": 39303,
+      "sha256": "84b8129dbd7e0137cba18e0b8c8ac5db397ba5b7fcb03a53ad9b4051e45f2e59",
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query",
+      "query": "parsed IPAC->CSV",
+      "fetched_utc": "2026-12-14T11:56:05.063991+00:00"
+    },
+    {
+      "file": "data/raw/ticv8_30arcsec.csv",
+      "bytes": 2536,
+      "sha256": "68a5ea4cf2d1ca422cb4d0c163a6221e72da0f792f325ddb1c4866358f5f846d",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "query": "MAST TIC Cone",
+      "fetched_utc": "2026-12-14T11:56:05.445954+00:00"
+    },
+    {
+      "file": "data/raw/ps1_30arcsec.csv",
+      "bytes": 94234,
+      "sha256": "9f6fe64e855d9f7ac2e1e45809b0d26c647eb4282101299a6dd64ec19e0922fc",
+      "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=198.412333&dec=-19.634583&radius=0.008333",
+      "query": "MAST PS1 DR2 Cone",
+      "fetched_utc": "2026-12-14T11:56:05.890088+00:00"
+    },
+    {
+      "file": "data/raw/mast_tess_obs.json",
+      "bytes": 7142,
+      "sha256": "b8b55f4ef97cf73db3353e2197f7689f20909a5bcf0107dd9075d4bfa841e1d1",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "query": "MAST TESS Filtered",
+      "fetched_utc": "2026-12-14T11:56:06.685478+00:00"
+    },
+    {
+      "file": "data/raw/tess_spoc_tess2023096110322-s0064-0000000203332157-0257-a_fast.fits",
+      "bytes": 11661120,
+      "sha256": "5c74d5475abd4ad5bb619732d57dca616edd762c41c6ccc20aaf636df5ae3d6a",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2023096110322-s0064-0000000203332157-0257-a_fast-lc.fits",
+      "query": "TESS FITS tess2023096110322-s0064-0000000203332157-0257-a_fast",
+      "fetched_utc": "2026-12-14T11:56:15.049405+00:00"
+    },
+    {
+      "file": "data/raw/tess_spoc_tess2023096110322-s0064-0000000203332157-0257-s.fits",
+      "bytes": 1969920,
+      "sha256": "966c38a4da06fa4edaa2362ed2ac00bc758294ae5936513672ca554cd67951ed",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:TESS/product/tess2023096110322-s0064-0000000203332157-0257-s_lc.fits",
+      "query": "TESS FITS tess2023096110322-s0064-0000000203332157-0257-s",
+      "fetched_utc": "2026-12-14T11:56:15.906826+00:00"
+    },
+    {
+      "file": "data/raw/tess_tess-spoc_hlsp_tess-spoc_tess_phot_0000000203332157-s0010_tess_v1_tp.fits",
+      "bytes": 155520,
+      "sha256": "7e961393af242409592612d01076f2ab68aac772ddcdd86d06fedb8208d346b5",
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HLSP/tess-spoc/s0010/target/0000/0002/0333/2157/hlsp_tess-spoc_tess_phot_0000000203332157-s0010_tess_v1_lc.fits",
+      "query": "TESS FITS hlsp_tess-spoc_tess_phot_0000000203332157-s0010_tess_v1_tp",
+      "fetched_utc": "2026-12-14T11:56:16.332002+00:00"
+    },
+    {
+      "file": "data/raw/legacy_dr10_cutout.jpg",
+      "bytes": 7430,
+      "sha256": "3959d49c3179fa71df77c7d4e18f8b4d3f009d6a547fcc152d536e1fab75336e",
+      "url": "https://www.legacysurvey.org/viewer/cutout.jpg?ra=198.412333&dec=-19.634583&layer=ls-dr10&pixscale=0.262&size=120",
+      "query": "LS DR10 31arcsec cutout",
+      "fetched_utc": "2026-12-14T11:56:17.682574+00:00"
+    },
+    {
+      "file": "data/raw/irsa_allwise_ibe.tbl",
+      "bytes": 4180,
+      "sha256": "934f7f2f1fe3c4db13a64a35f93ea74ca96976e01f7734d7da1ec517033f3b98",
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/wise/allwise/p3am_cdd?POS=198.412333,-19.634583",
+      "query": "IRSA AllWISE IBE search",
+      "fetched_utc": "2026-12-14T11:56:27.801722+00:00"
+    },
+    {
+      "file": "data/raw/allwise_w1_cutout.fits",
+      "bytes": 9546,
+      "sha256": "c891a03a1dc4ae2d530367b4e75e19df59815317f0d1772a492eb07bb26100fa",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w1-int-3.fits?center=198.412333,-19.634583&size=60arcsec",
+      "query": "AllWISE W1 60arcsec FITS",
+      "fetched_utc": "2026-12-14T11:56:37.667291+00:00"
+    },
+    {
+      "file": "data/raw/allwise_w2_cutout.fits",
+      "bytes": 9213,
+      "sha256": "88debd5816bee067ff8ebe805283ac6b5e5ebb2cd22ed61bd79c4ee9e1975109",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w2-int-3.fits?center=198.412333,-19.634583&size=60arcsec",
+      "query": "AllWISE W2 60arcsec FITS",
+      "fetched_utc": "2026-12-14T11:56:47.284680+00:00"
+    },
+    {
+      "file": "data/raw/allwise_w3_cutout.fits",
+      "bytes": 8238,
+      "sha256": "ea857412fc383cb186e665edf3b1fd82eabfdcdd4d8d63b3f374ba6d417a63eb",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w3-int-3.fits?center=198.412333,-19.634583&size=60arcsec",
+      "query": "AllWISE W3 60arcsec FITS",
+      "fetched_utc": "2026-12-14T11:57:04.407492+00:00"
+    },
+    {
+      "file": "data/raw/allwise_w4_cutout.fits",
+      "bytes": 7713,
+      "sha256": "c1339ab0e5f20ba50c7a0c011e06d697d78e1fb3bfddd4c6e7484cbf46462d73",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w4-int-3.fits?center=198.412333,-19.634583&size=60arcsec",
+      "query": "AllWISE W4 60arcsec FITS",
+      "fetched_utc": "2026-12-14T11:57:17.134121+00:00"
+    },
+    {
+      "file": "data/raw/allwise_tile_controls.csv",
+      "bytes": 382,
+      "sha256": "c94a1b43fd5879dfeaabf6713e7da317c65a7228d6ec19a097b5832fb501df7a",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync",
+      "query": "\n    SELECT TOP 3 designation, ra, dec, w1mpro, w2mpro, w3mpro, w4mpro,\n           w3snr, w4snr, cc_flags, ext_flg, coadd_id\n    FROM allwise_p3as_psd\n    WHERE coadd_id = '1984m197_ac51'\n      AND w1mpro BETWEEN 6.0 AND 8.5\n      AND w4snr > 12\n      AND ABS(w1mpro - w4mpro) < 0.25\n      AND cc_flags = '0000'\n      AND ext_flg = 0\n    ORDER BY w4snr DESC\n    ",
+      "fetched_utc": "2026-12-14T12:32:08.374440+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl1_w1_cutout.fits",
+      "bytes": 10003,
+      "sha256": "327d1a3a834aae16be6e0931d5d95c62ad092f5d0acfb6618f8df02e874a95fc",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w1-int-3.fits?center=198.319189,-19.753789&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131316.60-194513.6 W1 FITS",
+      "fetched_utc": "2026-12-14T12:32:09.845981+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl1_w3_cutout.fits",
+      "bytes": 8796,
+      "sha256": "ee6127d8c33104527cdfdd42dfad1192d1b4fe20146504e7bc1a6c717b626db2",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w3-int-3.fits?center=198.319189,-19.753789&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131316.60-194513.6 W3 FITS",
+      "fetched_utc": "2026-12-14T12:32:10.290293+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl1_w4_cutout.fits",
+      "bytes": 7913,
+      "sha256": "55b92da176ac3596418db27ed1bd6df248d7e2147282db77801b98e900251aa7",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w4-int-3.fits?center=198.319189,-19.753789&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131316.60-194513.6 W4 FITS",
+      "fetched_utc": "2026-12-14T12:32:10.761543+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl2_w1_cutout.fits",
+      "bytes": 9844,
+      "sha256": "701dfe5d77f6ce9b88fc136a8c264c3fdff6dd81431546489a7fbcdeef6feff1",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w1-int-3.fits?center=198.342654,-20.271512&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131322.23-201617.4 W1 FITS",
+      "fetched_utc": "2026-12-14T12:32:11.254351+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl2_w3_cutout.fits",
+      "bytes": 8676,
+      "sha256": "633a96d2b9872c860a456174fc9a3241337c96d6598ca5ec16ac07e682a5c144",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w3-int-3.fits?center=198.342654,-20.271512&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131322.23-201617.4 W3 FITS",
+      "fetched_utc": "2026-12-14T12:32:11.658549+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl2_w4_cutout.fits",
+      "bytes": 7834,
+      "sha256": "04cf94c27415b558f234e65930d183c2584c47a34e74e5fbde576b87abb297f9",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w4-int-3.fits?center=198.342654,-20.271512&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131322.23-201617.4 W4 FITS",
+      "fetched_utc": "2026-12-14T12:32:12.055426+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl3_w1_cutout.fits",
+      "bytes": 10012,
+      "sha256": "9dfece3283ad61e526892e4c51987171807b331bbbf4e1466b6bd4df28813eb3",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w1-int-3.fits?center=197.878693,-19.305417&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131130.88-191819.5 W1 FITS",
+      "fetched_utc": "2026-12-14T12:32:12.463791+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl3_w3_cutout.fits",
+      "bytes": 8623,
+      "sha256": "45df82ae5d03f6ea90abad820f710b65286aa793f93d9d89ed3ed251f5c2e653",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w3-int-3.fits?center=197.878693,-19.305417&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131130.88-191819.5 W3 FITS",
+      "fetched_utc": "2026-12-14T12:32:12.827222+00:00"
+    },
+    {
+      "file": "data/raw/allwise_ctrl3_w4_cutout.fits",
+      "bytes": 7663,
+      "sha256": "b68c405fde74a7391d9ff0cbf4a76a6701c44425d67b3986ce00524c01b4b1b8",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/wise/allwise/p3am_cdd/19/1984/1984m197_ac51/1984m197_ac51-w4-int-3.fits?center=197.878693,-19.305417&size=60arcsec",
+      "query": "AllWISE tile 1984m197_ac51 control J131130.88-191819.5 W4 FITS",
+      "fetched_utc": "2026-12-14T12:32:13.217531+00:00"
+    }
+  ]
+}

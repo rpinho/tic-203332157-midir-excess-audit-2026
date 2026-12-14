@@ -1,0 +1,52 @@
+\fixlen = T
+\RowsRetrieved = 4
+\QUERY_STATUS = 'OK'
+\ in_row_id
+\ in_ra
+\ in_dec
+\ band
+\ ___ WISE band number
+\ crval1 (deg)
+\ ___ reference RA J2000 position at crpix1,crpix2
+\ crval2 (deg)
+\ ___ reference Dec J2000 position at crpix1,crpix2
+\ ra1 (deg)
+\ ___ RA J2000 position at corner #1 (crpix1,crpix2=-.5,-.5)
+\ dec1 (deg)
+\ ___ Dec J2000 position at corner #1 (crpix1,crpix2=-.5,-.5)
+\ ra2 (deg)
+\ ___ RA J2000 position at corner #2 (crpix1,crpix2=naxis1+.5,-.5)
+\ dec2 (deg)
+\ ___ Dec J2000 position at corner #2 (crpix1,crpix2=naxis1+.5,-.5)
+\ ra3 (deg)
+\ ___ RA J2000 position at corner #3 (crpix1,crpix2=naxis1+.5,naxis1+.5)
+\ dec3 (deg)
+\ ___ Dec J2000 position at corner #3 (crpix1,crpix2=naxis1+.5,naxis1+.5)
+\ ra4 (deg)
+\ ___ RA J2000 position at corner #4 (crpix1,crpix2=-.5,naxis1+.5)
+\ dec4 (deg)
+\ ___ Dec J2000 position at corner #4 (crpix1,crpix2=-.5,naxis1+.5)
+\ magzp (mag)
+\ ___ relative photometric zero-point mag
+\ magzpunc (mag)
+\ ___ 1-sigma uncertainty in photometric zero-point mag
+\ coadd_id
+\ ___ coadd ID
+\ date_obs1
+\ ___ date and time of observation of earliest frame in coadd, UTC
+\ mid_obs
+\ ___ date and time of observation of middle frame in coadd, UTC
+\ date_obs2
+\ ___ date and time of observation of latest frame in coadd, UTC
+\ numfrms
+\ ___ number of image frames used to create coadd
+\ qa_status
+\ ___ QA status for coadd: Prelim, Reviewed, or Final
+|in_row_id|             in_ra|             in_dec|band|          crval1|          crval2|             ra1|            dec1|             ra2|            dec2|             ra3|            dec3|             ra4|            dec4|   magzp|magzpunc|     coadd_id|              date_obs1|                mid_obs|              date_obs2|numfrms|qa_status|
+|      int|            double|             double| int|          double|          double|          double|          double|          double|          double|          double|          double|          double|          double|  double|  double|         char|                   char|                   char|                   char|    int|     char|
+|         |                  |                   |    |             deg|             deg|             deg|             deg|             deg|             deg|             deg|             deg|             deg|             deg|     mag|     mag|             |                       |                       |                       |       |         |
+|     null|              null|               null|null|            null|            null|            null|            null|            null|            null|            null|            null|            null|            null|    null|    null|         null|                   null|                   null|                   null|   null|     null|
+         1 198.41233299999999 -19.634582999999999    4 198.400390000000 -19.687778000000 199.235558556081 -20.468294183306 197.565629160186 -20.468296058754 197.573745527162 -18.903821696013 199.227438225258 -18.903819838798 13.00000 0.012000 1984m197_ac51 2010-01-15 18:11:40.807 2010-07-10 08:51:24.797 2010-07-18 18:28:26.653     233    Prelim 
+         1 198.41233299999999 -19.634582999999999    2 198.400390000000 -19.687778000000 199.235558556081 -20.468294183306 197.565629160186 -20.468296058754 197.573745527162 -18.903821696013 199.227438225258 -18.903819838798 19.50000 0.007000 1984m197_ac51 2010-01-15 18:11:40.807 2010-07-11 13:25:42.207 2011-01-16 08:28:02.264     365    Prelim 
+         1 198.41233299999999 -19.634582999999999    3 198.400390000000 -19.687778000000 199.235558556081 -20.468294183306 197.565629160186 -20.468296058754 197.573745527162 -18.903821696013 199.227438225258 -18.903819838798 18.00000 0.012000 1984m197_ac51 2010-01-15 18:11:40.807 2010-07-10 08:51:24.797 2010-07-18 18:28:26.653     233    Prelim 
+         1 198.41233299999999 -19.634582999999999    1 198.400390000000 -19.687778000000 199.235558556081 -20.468294183306 197.565629160186 -20.468296058754 197.573745527162 -18.903821696013 199.227438225258 -18.903819838798 20.50000 0.006000 1984m197_ac51 2010-01-15 18:11:40.807 2010-07-11 13:25:42.207 2011-01-16 08:28:02.264     365    Prelim 

@@ -1,0 +1,22 @@
+# Verified Facts Sheet (`LAUNCH_FACTS.md`)
+
+- **Target:** `WISEA J131338.96-193804.5` (`TIC 203332157`, Gaia DR3 `3507313007364356608`)
+- **Attribution:** Originally flagged as a candidate warm mid-IR excess anomaly by **`@chiefofautism`**, whose callout prompted this independent pre-registered forensic audit.
+- **Distance:** `105.43 ± 0.19 pc` (`~344` light-years; `plx = 9.4853 ± 0.0167 mas`)
+- **Spectral Type / Properties:** Single old K5V–K6V main-sequence star (`T_eff = 4312–4399 K`, `R_* ≈ 0.70 R_sun`, `L_* ≈ 0.15 L_sun`, `RUWE = 1.129`, `rv_chisq_pvalue = 0.1451` across `28` Gaia RVS transits, `vbroad = 8.52 km/s`)
+- **Age / Youth Vetoes:**
+  - 6D Galactic velocity `(U, V, W) = (+53.56, -4.92, +1.40) km/s` (`v_tot = 53.8 km/s`) -> **`P_YMG = 2.8 × 10^-64`** (17.6σ from nearest young moving group, UCL).
+  - Gaia CMD `ΔM_G = +0.08 mag` (dead on old main sequence).
+  - TESS Sector 64 (20s + 2-min SPOC) & Sector 10 FFI: flat (`LS_power = 0.008`, `0` flares in 2-min cadence and Sector 10; `6` unconfirmed single-cadence spikes in 20s cadence absent in simultaneous 2-min SPOC).
+  - GALEX UV: `0` detections within `30"`.
+- **Mid-IR Excess:**
+  - AllWISE: `W1 = 9.785 ± 0.022`, `W2 = 9.767 ± 0.021`, `W3 = 8.291 ± 0.021` (`SNR 50.7`, `w3rchi2 = 1.004`), `W4 = 6.360 ± 0.050` (`SNR 21.7`, `w4rchi2 = 1.137`), `cc_flags = 0000`, `ext_flg = 0`, `ph_qual = AAAA`.
+  - Model A1: `T_dust = 219.8 K`, `f_IR = 1.08% L_*` (`18.4σ` W3, `17.0σ` W4).
+  - Model A2 (`Ks`-anchored): `T_dust = 229.4 K`, `f_IR = 1.14% L_*` (`26.2σ` W3, `20.7σ` W4); `~1.34%–1.44% L_*` if `A_V = 0`.
+- **Co-Spatiality & Background-Galaxy Veto:**
+  - 10.44-year NEOWISE-R (`22` epochs, `186` exposures): `W1/W2` co-moves with Gaia (`α = 0.981`, `Δχ² = +3,325.3`, flat `W1 - W2 = -0.0006 ± 0.018`).
+  - AllWISE 2D-Gaussian FITS centroids vs Gaia `2010.306`: `W1 = 0.065"`, `W3 = 0.411"`, `W4 = 0.411"` (`FWHM_W4 = 14.6" × 15.3"`). Raw band-to-band `W3 - W1 = 0.413"` SE, `W4 - W1 = 0.437"` SE — matching 3 archived zero-excess control stars in tile `1984m197_ac51` (`0.330"`, `0.255"` SE) -> **tile-calibrated offsets `W3 = 0.092"`, `W4 = 0.205"`** (`< 1σ` residual).
+  - Extragalactic chance alignment (`W4 ≤ 6.36`, `Σ_gal = 0.5445 deg^-2`): `P_chance = 2.23 × 10^-8` at 2D-Gaussian `W4` (`r = 0.411"`), `2.53 × 10^-8` at raw `W4 - W1` (`r = 0.437"`), and `3.65 × 10^-8` at intensity-weighted `W4` (`r = 0.526"`), corresponding to `~2.2%–3.7%` (`~1 in 45` to `~1 in 27`) sky-wide with a `10^6` trial factor. `0` Gaia neighbors `< 19.4"`, `0` CatWISE neighbors `< 8.9"`, `0` NED/IRAS/AKARI matches.
+- **Critical Caveat (Uneliminated Alternative):** `W1/W2` NEOWISE-R co-movement does **not** prove `W3/W4` co-movement because `W1/W2` is `~100%` stellar photosphere (`frac_ex(W2) = 0%`). An optically hidden (`< 0.5"` behind the saturated `G = 12.5` star) background Dust-Obscured Galaxy (DOG) therefore remains a `~1-in-40` (`~2.2%–2.5%` sky-wide at `r = 0.41"–0.44"`) uneliminated alternative alongside a natural old-star extreme warm debris disk (e.g. from a late rocky-planet giant collision).
+- **Calibration (Model C, `N = 6,000`):** `TPR = 97.47%`, `FPR_bg = 0.73%`, `FPR_young = 0.00%`, `FPR_normal = 0.00%`.
+- **Forensic Verdict:** **`ANOMALOUS_OLD_WARM_EXCESS`** — top-priority target for a single `12–22 μm` (JWST/MIRI, VLT/VISIR) or ALMA astrometric epoch to test whether the `W3/W4` source has moved `1.51"` with the star since 2010.3.
