@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "Independent Pre-Registered Forensic Audit of WISEA J131338.96-193804.5 (TIC 203332157): Confirmed 220-229 K ~1.1% L* Mid-IR Excess on an Old Single 105 pc K5V-K6V Star"
+message: "If you use this code, protocol, or forensic audit, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/tic-203332157-midir-excess-audit-2026"
+doi: "10.5281/zenodo.25192322"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-14"
+abstract: >-
+  Independent, pre-registered multi-archive forensic audit testing whether the
+  ~220 K, ~1.1%-1.4% L* mid-IR excess around the 105.4 pc K5V-K6V star
+  WISEA J131338.96-193804.5 (TIC 203332157, Gaia DR3 3507313007364356608,
+  originally flagged by @chiefofautism) is a genuine unexplained warm-IR
+  anomaly / rare old-star extreme debris disk, or a background dusty galaxy,
+  young star, binary, or WISE artifact. Under the frozen three-model rubric
+  (Model C 6,000-target calibration: TPR 97.47%, FPR_bg 0.73%, FPR_young 0.00%,
+  FPR_normal 0.00%), the star passes all automated and manual vetoes
+  (ANOMALOUS_OLD_WARM_EXCESS): T_dust = 219.8 K (f_IR = 1.08% L*, Model A1) /
+  229.4 K (f_IR = 1.14% L*, Model A2), AllWISE W3 = 8.291 (SNR 50.7), W4 = 6.360
+  (SNR 21.7), cc_flags = 0000, ext_flg = 0; old single K5V-K6V confirmed by
+  6D kinematics (P_YMG = 2.8e-64), Gaia CMD (Delta M_G = +0.08 mag), RUWE = 1.129,
+  rv_chisq_pvalue = 0.1451 (28 RVS transits), flat TESS Sector 64 & 10 light curves,
+  and 0 GALEX detections; tile-calibrated (1984m197_ac51, 3 zero-excess controls)
+  2D-Gaussian W3 - W1 = 0.092" and W4 - W1 = 0.205" (<1 sigma). Critically,
+  10.44-year NEOWISE-R W1/W2 co-movement does not prove W3/W4 co-movement, leaving
+  an optically hidden (<0.5") background Dust-Obscured Galaxy (~1-in-40 sky-wide
+  chance alignment) uneliminated alongside an extreme warm debris disk until a
+  single JWST/MIRI, VLT/VISIR, or ALMA epoch tests the 1.51" proper-motion shift
+  since 2010.3. Passed Round 2 independent blind CLEAN_ROOM refereeing
+  (VERDICT: ACCEPT) with 28/28 SHA-256 verified archive files and 10/10 pytest
+  checks. Directed and reviewed by Ricardo Pinho; pipeline implementation,
+  statistical modeling, and independent blind CLEAN_ROOM refereeing were
+  performed with AI assistance. Not externally peer-reviewed.
+keywords:
+  - astronomy
+  - mid-infrared excess
+  - debris disks
+  - technosignatures
+  - AllWISE
+  - NEOWISE-R
+  - Gaia DR3
+  - TESS
+  - TIC 203332157
+  - open science

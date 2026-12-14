@@ -20,3 +20,7 @@
 - **Critical Caveat (Uneliminated Alternative):** `W1/W2` NEOWISE-R co-movement does **not** prove `W3/W4` co-movement because `W1/W2` is `~100%` stellar photosphere (`frac_ex(W2) = 0%`). An optically hidden (`< 0.5"` behind the saturated `G = 12.5` star) background Dust-Obscured Galaxy (DOG) therefore remains a `~1-in-40` (`~2.2%–2.5%` sky-wide at `r = 0.41"–0.44"`) uneliminated alternative alongside a natural old-star extreme warm debris disk (e.g. from a late rocky-planet giant collision).
 - **Calibration (Model C, `N = 6,000`):** `TPR = 97.47%`, `FPR_bg = 0.73%`, `FPR_young = 0.00%`, `FPR_normal = 0.00%`.
 - **Forensic Verdict:** **`ANOMALOUS_OLD_WARM_EXCESS`** — top-priority target for a single `12–22 μm` (JWST/MIRI, VLT/VISIR) or ALMA astrometric epoch to test whether the `W3/W4` source has moved `1.51"` with the star since 2010.3.
+- **Public Archive & Citation:**
+  - **GitHub:** https://github.com/rpinho/tic-203332157-midir-excess-audit-2026
+  - **Zenodo Version DOI (v1.0.0):** [10.5281/zenodo.25192322](https://doi.org/10.5281/zenodo.25192322) (Concept DOI: [10.5281/zenodo.25192321](https://doi.org/10.5281/zenodo.25192321))
+  - **Author & License:** Ricardo Pinho (ORCID `0009-0006-2744-2599`), `CC-BY-4.0`, R2 Blind `CLEAN_ROOM` Referee `VERDICT: ACCEPT`.

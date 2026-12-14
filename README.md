@@ -1,5 +1,6 @@
 # Forensic Audit of `WISEA J131338.96-193804.5` (`TIC 203332157`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25192322.svg)](https://doi.org/10.5281/zenodo.25192322)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Independent, pre-registered multi-archive forensic audit testing whether the `~220 K`, `~1.1%–1.4% L_*` mid-IR excess around the `105.4 pc` K5V–K6V star `WISEA J131338.96-193804.5` (`TIC 203332157`, Gaia DR3 `3507313007364356608`) is a genuine unexplained warm-IR anomaly / rare old-star extreme debris disk, or a background dusty galaxy, young star, binary, or WISE artifact.
@@ -41,3 +42,23 @@ python -m src.run_audit         # Run Models A & B + generate fig1_tic203332157_
 - **Credit:** Original candidate identification by `@chiefofautism`.
 - **AI-Assistance Disclosure:** Directed and reviewed by Ricardo Pinho; pipeline implementation, statistical modeling, synthetic calibration, and independent blind clean-room refereeing were performed with AI assistance. All measurements are reproduced directly from public ESA Gaia DR3, IRSA (AllWISE, 2MASS, CatWISE2020, NEOWISE-R), MAST (TESS SPOC, TIC v8.2, Pan-STARRS DR2, GALEX), and Legacy Survey DR10 archives, verified against SHA-256 checksums (`28/28` raw files), and locked by 10 automated `pytest` regression tests. Not externally peer-reviewed.
 - **License:** [CC BY 4.0](LICENSE)
+
+## Citation
+
+If you use this code, protocol, or forensic audit, please cite the Zenodo archive (see [`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@software{pinho_2026_tic_203332157,
+  author       = {Pinho, Ricardo},
+  title        = {{Independent Pre-Registered Forensic Audit of WISEA J131338.96-193804.5 (TIC 203332157): Confirmed 220-229 K ~1.1% L* Mid-IR Excess on an Old Single 105 pc K5V-K6V Star}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25192322},
+  url          = {https://doi.org/10.5281/zenodo.25192322}
+}
+```
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25192322](https://doi.org/10.5281/zenodo.25192322)
+- **Concept DOI (all versions):** [10.5281/zenodo.25192321](https://doi.org/10.5281/zenodo.25192321)
